@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "capturedAt": "2026-12-04T06:17:39Z",
+  "provider": "GeckoTerminal (CoinGecko Onchain public API)",
+  "network": "solana",
+  "usdcMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "wrappedSolMint": "So11111111111111111111111111111111111111112",
+  "selection": "Exact token mints; deepest pool per DEX with >=48 closed hourly USDC-side USD candles; top three DEX pools by liquidity",
+  "requests": [
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=1",
+      "sampledAt": "2026-12-04T06:14:39Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=2",
+      "sampledAt": "2026-12-04T06:14:40Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=3",
+      "sampledAt": "2026-12-04T06:14:41Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=4",
+      "sampledAt": "2026-12-04T06:14:41Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=5",
+      "sampledAt": "2026-12-04T06:14:42Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=6",
+      "sampledAt": "2026-12-04T06:15:07Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=7",
+      "sampledAt": "2026-12-04T06:15:15Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=8",
+      "sampledAt": "2026-12-04T06:15:40Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=9",
+      "sampledAt": "2026-12-04T06:15:41Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=10",
+      "sampledAt": "2026-12-04T06:15:50Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+      "sampledAt": "2026-12-04T06:16:14Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+      "sampledAt": "2026-12-04T06:16:15Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+      "sampledAt": "2026-12-04T06:16:39Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+      "sampledAt": "2026-12-04T06:16:40Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Gf7sXMoP8iRw4iiXmJ1nq4vxcRycbGXy5RL8a8LnTd3v/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=base",
+      "sampledAt": "2026-12-04T06:17:05Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/BwNJma5cJzn9jobrsc4d7UuWHekjai1B7oUdRzRnVqAM/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+      "sampledAt": "2026-12-04T06:17:05Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+      "sampledAt": "2026-12-04T06:17:30Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/AdmoAEv4VKu2nUwYt8Ps59SoPnF53yFxQgZD6sFwMZF5/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+      "sampledAt": "2026-12-04T06:17:39Z"
+    }
+  ],
+  "selectedDexIds": {
+    "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "orca",
+    "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2": "raydium",
+    "Gf7sXMoP8iRw4iiXmJ1nq4vxcRycbGXy5RL8a8LnTd3v": "pumpswap"
+  },
+  "candleSources": {
+    "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+    "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2": "https://api.geckoterminal.com/api/v2/networks/solana/pools/58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=quote",
+    "Gf7sXMoP8iRw4iiXmJ1nq4vxcRycbGXy5RL8a8LnTd3v": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Gf7sXMoP8iRw4iiXmJ1nq4vxcRycbGXy5RL8a8LnTd3v/ohlcv/hour?aggregate=1&limit=100&currency=usd&token=base"
+  },
+  "rejectedCandidates": [],
+  "candleTime": "UTC hour end; provider OHLCV bucket start + 3600 seconds. Prices and volume are unchanged."
+}
